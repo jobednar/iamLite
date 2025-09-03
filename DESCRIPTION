@@ -1,0 +1,26 @@
+Package: iamLite
+Title: iamLite ("I am lite"): A lightweight reduced complexity integrated assessment model
+Version: 0.1.0
+Authors@R: 
+    person("Johannes", "Bednar", , "bednar@iiasa.ac.at", role = c("aut", "cre"))
+Description: The `iamLite` package provides a compact and flexible framework to run cost-based IAM scenarios with carbon price as input and various variables (like energy, emissions, CCS, etc) as output.
+URL: https://github.com/jobednar/iamLite,
+     https://pure.iiasa.ac.at/id/eprint/20834/
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: 
+    R (>= 3.5)
+LazyData: false
+Imports:
+        dplyr,
+        tibble,
+        purrr,
+        magrittr,
+	tidyr,
+	rlang
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
